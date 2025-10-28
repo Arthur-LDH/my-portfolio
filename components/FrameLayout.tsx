@@ -7,13 +7,13 @@ interface FrameLayoutProps {
 
 export default function FrameLayout({ children }: FrameLayoutProps) {
   return (
-    <div className="min-h-screen p-4 md:p-6 lg:p-8">
+    <div className="min-h-screen p-4 md:p-6 lg:p-7">
       {/* Outer Frame Container */}
-      <div className="relative h-[calc(100vh-2rem)] md:h-[calc(100vh-3rem)] lg:h-[calc(100vh-4rem)] overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
+      <div className="relative h-[calc(100vh-2rem)] md:h-[calc(100vh-3rem)] lg:h-[calc(100vh-3.5rem)] overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
         
         {/* Content Area with scroll */}
         <div className="relative h-full overflow-y-auto overflow-x-hidden z-0">
-          <div className="min-h-full px-6 py-20 md:px-12 md:py-24">
+          <div className="min-h-full">
             {children}
           </div>
         </div>
@@ -39,7 +39,7 @@ export default function FrameLayout({ children }: FrameLayoutProps) {
         
           {/* Corner Decorations - Top Right */}
           <div className="absolute top-0 right-0">
-            <svg className="w-4 h-4 md:w-5 md:h-5 lg:w-6 lg:h-6" viewBox="0 0 13 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg className="w-4 h-4 md:w-5 md:h-5 lg:w-6 lg:h-6" viewBox="0 0 12 14" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M13.313 13.314a8.001 8.001 0 0 0-2.342-5.657L5.656 2.343A7.998 7.998 0 0 0 0 0h13.313v13.314Z" fill="#070707"/>
             </svg>
           </div>
@@ -125,6 +125,13 @@ export default function FrameLayout({ children }: FrameLayoutProps) {
             </svg>
           </div>
         </div>
+
+        <div className='absolute -top-0.5 left-1/2 -translate-x-1/2 z-30 block'>
+          <p className='font-xeonic text-xs tracking-[2.5] text-pastel-yellow'>
+            Webcalibur
+          </p>
+        </div>
+
 
       </div>
     </div>
