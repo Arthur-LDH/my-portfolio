@@ -15,7 +15,7 @@ export default function Home() {
     // 'Forger votre légende du web',
     // 'Concepteur Développeur Web',
     // 'Freelance',
-    'Webcalibur',
+    'Concepteur / Développeur Freelance',
   ];
 
   const [animatedTitle, setAnimatedTitle] = useState<string>(
@@ -65,7 +65,7 @@ export default function Home() {
     <FrameLayout>
       <>
         {/* Hero Section - Full Width Background */}
-        <section className="w-screen min-h-[100vh] relative left-1/2 right-1/2 -mx-[50vw] overflow-hidden">
+        <section className="w-screen min-h-[calc(100vh-2rem)] relative left-1/2 right-1/2 -mx-[50vw] overflow-hidden">
           {/* Background Image */}
           <img
             src="/hero_section_bg_light.png"
@@ -75,35 +75,38 @@ export default function Home() {
           />
 
           {/* Content Overlay */}
-          <div className="relative z-10">
+          <div className="relative z-10 before:absolute before:inset-0 before:bg-[url(/dots-grid-dark-coral.svg)] before:bg-repeat before:bg-[length:40px_40px] before:opacity-30 before:z-[-1]">
 
             {/* Hero Content */}
-            <div className="max-w-[90vw] mx-auto px-6 pt-12 min-h-[100vh] flex flex-col items-center text-center justify-around">
+            <div className="max-w-[90vw] mx-auto px-6 py-12 md:py-8 min-h-[calc(100vh-4rem)] flex flex-col justify-center gap-16">
 
-              <h1 className="text-4xl md:text-8xl lg:text-15xl font-bolder mb-6 font-t012 text-black uppercase">
-                  {animatedTitle}
-              </h1>
-
-              <div className="flex gap-4 flex-wrap justify-center">
-                <CyberButton
+              <div className='w-fit mx-auto lg:-mt-24'>
+                <h1 className="text-5xl md:text-8xl lg:text-14xl font-bolder font-t012 text-black uppercase text-center">
+                     Webcalibur
+                </h1>
+                <h2 className='font-xeonic text-xs md:text-xl lg:text-2xl text-black text-center lg:text-right lg:-mt-12'>Concepteur / Développeur Freelance</h2>
+              </div>
+              
+              <div className="flex gap-12 flex-wrap items-center justify-center md:pb-32 lg:pb-48">
+                {/* <CyberButton
                   onClick={() => router.push('/projects')}
                   tag="PRJ_18"
-                  primaryHue={195}
+                  primaryHue={45}
                   primaryLightness={50}
-                  shadowPrimaryHue={180}
+                  shadowPrimaryHue={20}
                   shadowSecondaryHue={60}
                   fontSize={18}
                   minWidth={200}
                   height={50}
                 >
                   Mes Projets
-                </CyberButton>
+                </CyberButton> */}
                 <CyberButton
                   onClick={() => router.push('/contact')}
                   tag="CNT_85"
-                  primaryHue={270}
+                  primaryHue={50}
                   primaryLightness={50}
-                  shadowPrimaryHue={180}
+                  shadowPrimaryHue={30}
                   shadowSecondaryHue={60}
                   fontSize={18}
                   minWidth={200}
@@ -111,13 +114,26 @@ export default function Home() {
                 >
                   Me Contacter
                 </CyberButton>
+
               </div>
+
+              <div className='hidden md:block absolute bottom-[1vh] left-[5vw]'>
+                <p className='font-t012 text-8xl lg:text-10xl text-black opacity-80'>
+                  Web
+                </p>
+              </div>
+
+              <div className='hidden md:block absolute bottom-[1vh] right-[5vw]'>
+                <p className='font-t012 text-8xl lg:text-10xl text-black opacity-80'>
+                  Data
+                </p>
+              </div>
+
             </div>
           </div>
         </section>
 
-        <div>
-        <main className="max-w-6xl mx-auto px-6 pt-12 pb-20">
+        <section className="max-w-6xl mx-auto px-6 pt-12 pb-20 before:absolute before:inset-0 before:bg-[url(/dots-grid-dark-coral.svg)] before:bg-repeat before:bg-[length:40px_40px] before:opacity-30 before:z-[-1]">
           {/* Skills Section */}
           <div className="mt-32">
             <h2 className="text-3xl font-bold text-white text-center mb-12">
@@ -151,15 +167,14 @@ export default function Home() {
               Démarrer un projet
             </Link>
           </div>
-        </main>
+        </section>
 
-      {/* Footer */}
-      <footer className="border-t border-gray-800 mt-20">
-        <div className="max-w-6xl mx-auto px-6 py-8 text-center text-gray-400">
-          <p>© 2025 - Tous droits réservés</p>
-        </div>
-      </footer>
-        </div>
+          {/* Footer */}
+          <footer className="border-t border-gray-800 mt-20">
+            <div className="max-w-6xl mx-auto px-6 py-8 text-center text-gray-400">
+              <p>© 2025 - Tous droits réservés</p>
+            </div>
+          </footer>
       </>
     </FrameLayout>
   );

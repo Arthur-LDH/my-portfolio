@@ -126,7 +126,7 @@ export default function FrameLayout({ children }: FrameLayoutProps) {
           </div>
         </div>
 
-        <div className='absolute -top-0.5 left-1/2 -translate-x-1/2 z-30 block'>
+        <div className='hidden md:block absolute -top-0.5 left-1/2 -translate-x-1/2 z-30 block'>
           <p className='font-xeonic text-xs tracking-[2.5] text-pastel-yellow'>
             Webcalibur
           </p>
