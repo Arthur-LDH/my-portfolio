@@ -51,7 +51,7 @@ export default function Home() {
           setTimeout(() => {
             currentIndex = (currentIndex + 1) % names.length;
             animateText(names[currentIndex]);
-          }, 5000);
+          }, 10000);
         }
       }, 30);
 
@@ -80,7 +80,7 @@ export default function Home() {
             {/* Hero Content */}
             <div className="max-w-[90vw] mx-auto px-6 pt-12 min-h-[100vh] flex flex-col items-center text-center justify-around">
 
-              <h1 className="text-4xl md:text-8xl font-bolder mb-6 font-astron text-black">
+              <h1 className="text-4xl md:text-8xl lg:text-15xl font-bolder mb-6 font-t012 text-black uppercase">
                   {animatedTitle}
               </h1>
 
@@ -92,6 +92,9 @@ export default function Home() {
                   primaryLightness={50}
                   shadowPrimaryHue={180}
                   shadowSecondaryHue={60}
+                  fontSize={18}
+                  minWidth={200}
+                  height={50}
                 >
                   Mes Projets
                 </CyberButton>
@@ -99,9 +102,12 @@ export default function Home() {
                   onClick={() => router.push('/contact')}
                   tag="CNT_85"
                   primaryHue={270}
-                  primaryLightness={180}
-                  shadowPrimaryHue={110}
-                  shadowSecondaryHue={180}
+                  primaryLightness={50}
+                  shadowPrimaryHue={180}
+                  shadowSecondaryHue={60}
+                  fontSize={18}
+                  minWidth={200}
+                  height={50}
                 >
                   Me Contacter
                 </CyberButton>

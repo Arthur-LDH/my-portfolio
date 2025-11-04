@@ -3,7 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #070707;
-  --pastel-yellow: #ffdfc4;
+  --pastel-yellow: #ffff82;
 }
 
 @theme inline {
@@ -14,19 +14,20 @@
   --font-mono: var(--font-geist-mono);
   --font-astron: var(--font-astron-valley);
   --font-xeonic: var(--font-xeonic);
+  --font-t012: var(--font-t012);
 
   /* Custom font sizes larger than 9xl */
-  --font-size-10xl: 10rem;
+  --text-10xl: 10rem;
   --line-height-10xl: 1;
-  --font-size-11xl: 12rem;
+  --text-11xl: 12rem;
   --line-height-11xl: 1;
-  --font-size-12xl: 14rem;
+  --text-12xl: 14rem;
   --line-height-12xl: 1;
-  --font-size-13xl: 16rem;
+  --text-13xl: 16rem;
   --line-height-13xl: 1;
-  --font-size-14xl: 18rem;
+  --text-14xl: 18rem;
   --line-height-14xl: 1;
-  --font-size-15xl: 20rem;
+  --text-15xl: 20rem;
   --line-height-15xl: 1;
 }
 
@@ -50,7 +51,7 @@ body {
   --primary-hue: 0;
   --primary-lightness: 50;
   --color: hsl(0, 0%, 100%);
-  --font-size: 26px;
+  --text: 26px;
   --shadow-primary-hue: 180;
   --label-size: 9px;
   --shadow-secondary-hue: 60;
@@ -66,12 +67,12 @@ body {
   --clip-six: polygon(0 40%, 100% 40%, 100% 85%, 95% 85%, 95% 85%, 85% 85%, 85% 85%, 8% 85%, 0 70%);
   --clip-seven: polygon(0 63%, 100% 63%, 100% 80%, 95% 80%, 95% 80%, 85% 80%, 85% 80%, 8% 80%, 0 70%);
 
-  font-family: inherit;
+  font-family: var(--font-geist-sans);
   color: var(--color);
   cursor: pointer;
   background: transparent;
   text-transform: uppercase;
-  font-size: var(--font-size);
+  /* text: var(--text); */
   outline: transparent;
   letter-spacing: 2px;
   position: relative;
@@ -114,14 +115,16 @@ body {
 
 .cyber-button__tag {
   position: absolute;
+  z-index: 0;
   padding: 1px 4px;
   letter-spacing: 1px;
   line-height: 1;
   bottom: -5%;
-  right: 5%;
+  right: 1%;
   font-weight: normal;
   color: hsl(0, 0%, 0%);
   font-size: var(--label-size);
+  background-color: var(--pastel-yellow);
 }
 
 .cyber-button__glitch {

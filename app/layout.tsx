@@ -25,6 +25,12 @@ const xeonicKedua = localFont({
   display: "swap",
 });
 
+const t012 = localFont({
+  src: "../public/fonts/T-012.woff2",
+  variable: "--font-t012",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: "Webcalibur",
   description: "Arthur Le D'Hervé - Portfolio",
@@ -38,7 +44,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${astronValley.variable} ${xeonicKedua.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${astronValley.variable} ${xeonicKedua.variable} ${t012.variable} antialiased`}
       >
         {children}
       </body>

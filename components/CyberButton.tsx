@@ -9,6 +9,9 @@ interface CyberButtonProps {
   primaryLightness?: number;
   shadowPrimaryHue?: number;
   shadowSecondaryHue?: number;
+  fontSize?: number;
+  minWidth?: number;
+  height?: number;
 }
 
 const CyberButton: React.FC<CyberButtonProps> = ({
@@ -19,7 +22,10 @@ const CyberButton: React.FC<CyberButtonProps> = ({
   primaryHue = 0,
   primaryLightness = 50,
   shadowPrimaryHue = 180,
-  shadowSecondaryHue = 60
+  shadowSecondaryHue = 60,
+  fontSize = 26,
+  minWidth = 300,
+  height = 75
 }) => {
   return (
     <button
@@ -30,6 +36,10 @@ const CyberButton: React.FC<CyberButtonProps> = ({
         '--primary-lightness': primaryLightness,
         '--shadow-primary-hue': shadowPrimaryHue,
         '--shadow-secondary-hue': shadowSecondaryHue,
+        '--font-size': `${fontSize}px`,
+        minWidth: `${minWidth}px`,
+        height: `${height}px`,
+        lineHeight: `${height}px`,
       } as React.CSSProperties}
     >
       {children}<span aria-hidden>_</span>
