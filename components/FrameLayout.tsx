@@ -68,6 +68,37 @@ export default function FrameLayout({ children }: FrameLayoutProps) {
             </div>
           </div>
 
+          {/* White Corner Decorations (Outside) */}
+          <div id="corner-decorations-outside" className="z-40 pointer-events-none">
+            {/* White Corner Decoration - Top Left */}
+            <div className='absolute top-0 left-0 mt-[0.69em] ml-[0.69em]'>
+              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fillRule="evenodd" clipRule="evenodd" d="M0 9.5a.5.5 0 0 0 1 0v-4A4.5 4.5 0 0 1 5.5 1h4a.5.5 0 0 0 0-1H1a1 1 0 0 0-1 1v8.5Z" fill="#FEF6F1"/>
+              </svg>
+            </div>
+            
+            {/* White Corner Decoration - Top Right */}
+            <div className='fixed top-0 right-0 mt-[0.69em] mr-[0.69em]'>
+              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fillRule="evenodd" clipRule="evenodd" d="M10 9.5a.5.5 0 0 1-1 0v-4A4.5 4.5 0 0 0 4.5 1h-4a.5.5 0 0 1 0-1H9a1 1 0 0 1 1 1v8.5Z" fill="#FEF6F1"/>
+              </svg>
+            </div>
+            
+            {/* White Corner Decoration - Bottom Left */}
+            <div className='fixed bottom-0 left-0 mb-[0.69em] ml-[0.69em]'>
+              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fillRule="evenodd" clipRule="evenodd" d="M0 .5a.5.5 0 0 1 1 0v4A4.5 4.5 0 0 0 5.5 9h4a.5.5 0 0 1 0 1H1a1 1 0 0 1-1-1V.5Z" fill="#FEF6F1"/>
+              </svg>
+            </div>
+            
+            {/* White Corner Decoration - Bottom Right */}
+            <div className='fixed bottom-0 right-0 mb-[0.69em] mr-[0.69em]'>
+              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fillRule="evenodd" clipRule="evenodd" d="M10 .5a.5.5 0 0 0-1 0v4A4.5 4.5 0 0 1 4.5 9h-4a.5.5 0 0 0 0 1H9a1 1 0 0 0 1-1V.5Z" fill="#FEF6F1"/>
+              </svg>
+            </div>
+          </div>
+
           {/* Side Cutouts */}
           <div id="corner-cutout" className='z-20 pointer-events-none'>
             {/* Right Side Cutout */}
@@ -104,36 +135,7 @@ export default function FrameLayout({ children }: FrameLayoutProps) {
             v1.0
           </div>
 
-          {/* White Corner Decorations (Outside) */}
-          <div id="corner-decorations-outside" className="z-40 pointer-events-none">
-            {/* White Corner Decoration - Top Left */}
-            <div className='absolute top-0 left-0 mt-[0.69em] ml-[0.69em]'>
-              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fillRule="evenodd" clipRule="evenodd" d="M0 9.5a.5.5 0 0 0 1 0v-4A4.5 4.5 0 0 1 5.5 1h4a.5.5 0 0 0 0-1H1a1 1 0 0 0-1 1v8.5Z" fill="#FEF6F1"/>
-              </svg>
-            </div>
-            
-            {/* White Corner Decoration - Top Right */}
-            <div className='fixed top-2 right-2 md:top-3 md:right-3 lg:top-4 lg:right-4'>
-              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fillRule="evenodd" clipRule="evenodd" d="M10 9.5a.5.5 0 0 1-1 0v-4A4.5 4.5 0 0 0 4.5 1h-4a.5.5 0 0 1 0-1H9a1 1 0 0 1 1 1v8.5Z" fill="#FEF6F1"/>
-              </svg>
-            </div>
-            
-            {/* White Corner Decoration - Bottom Left */}
-            <div className='fixed bottom-2 left-2 md:bottom-3 md:left-3 lg:bottom-4 lg:left-4'>
-              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fillRule="evenodd" clipRule="evenodd" d="M0 .5a.5.5 0 0 1 1 0v4A4.5 4.5 0 0 0 5.5 9h4a.5.5 0 0 1 0 1H1a1 1 0 0 1-1-1V.5Z" fill="#FEF6F1"/>
-              </svg>
-            </div>
-            
-            {/* White Corner Decoration - Bottom Right */}
-            <div className='fixed bottom-2 right-2 md:bottom-3 md:right-3 lg:bottom-4 lg:right-4'>
-              <svg className="w-[0.69em]" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fillRule="evenodd" clipRule="evenodd" d="M10 .5a.5.5 0 0 0-1 0v4A4.5 4.5 0 0 1 4.5 9h-4a.5.5 0 0 0 0 1H9a1 1 0 0 0 1-1V.5Z" fill="#FEF6F1"/>
-              </svg>
-            </div>
-          </div>
+          
 
           <div className='hidden md:block absolute left-1/2 mt-[1em] -translate-x-1/2 z-30 block'>
             <p className='font-xeonic text-xs tracking-[2.5] text-pastel-yellow'>
